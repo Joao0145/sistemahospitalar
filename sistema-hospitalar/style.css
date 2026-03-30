@@ -1,0 +1,46 @@
+body {
+  background: #111;
+  color: white;
+  font-family: Arial;
+}
+
+header {
+  background: black;
+  color: yellow;
+  text-align: center;
+  padding: 15px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  background: yellow;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+section {
+  display: none;
+  padding: 20px;
+}
+
+#home {
+  display: block;
+}
+
+input {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+img {
+  width: 400px;   /* tamanho menor */
+  height: auto;   /* mantém proporção */
+  border-radius: 10px;
+}

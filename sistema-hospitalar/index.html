@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Clínica</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Firebase -->
+ <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+
+<header>
+  <h1>Clínica Saúde+</h1>
+</header>
+
+<nav>
+  <button onclick="mostrarAba('home')">Home</button>
+  <button onclick="mostrarAba('agendamento')">Agendamento</button>
+  <button onclick="mostrarAba('cadastro')">Cadastro</button>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <h2>Especialidades</h2>
+  <ul>
+    <li>Cardiologia</li>
+    <li>Dermatologia</li>
+    <li>Ortopedia</li>
+    <li>Pediatria</li>
+    <li>Ginecologia</li>
+    <li>Neurologia</li>
+    <li>Psiquiatria</li>
+    <li>Oftalmologia</li>
+    <li>Urologia</li>
+    <li>Endocrinologia</li>
+    <li>Clínico Geral</li>
+  </ul>
+
+  <h2>Fotos</h2>
+  <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3">
+</section>
+
+<!-- AGENDAMENTO -->
+<section id="agendamento">
+  <h2>Agendar</h2>
+  <input type="text" id="medico" placeholder="Médico">
+  <input type="date" id="data">
+  <input type="time" id="hora">
+  <button onclick="agendar()">Agendar</button>
+</section>
+
+<!-- CADASTRO -->
+<section id="cadastro">
+  <h2>Cadastro</h2>
+  <input type="text" id="nome" placeholder="Nome completo">
+  <input type="text" id="cpf" placeholder="CPF">
+  <input type="text" id="rg" placeholder="RG">
+  <input type="date" id="nascimento">
+  <input type="text" id="cep" placeholder="CEP">
+  <button onclick="cadastrar()">Cadastrar</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
